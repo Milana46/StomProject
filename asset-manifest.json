@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/StomProject/static/css/main.f7f75c76.css",
-    "main.js": "/StomProject/static/js/main.b303d9f8.js",
+    "main.js": "/StomProject/static/js/main.bac32cac.js",
     "static/js/453.4a874ad6.chunk.js": "/StomProject/static/js/453.4a874ad6.chunk.js",
     "index.html": "/StomProject/index.html",
     "main.f7f75c76.css.map": "/StomProject/static/css/main.f7f75c76.css.map",
-    "main.b303d9f8.js.map": "/StomProject/static/js/main.b303d9f8.js.map",
+    "main.bac32cac.js.map": "/StomProject/static/js/main.bac32cac.js.map",
     "453.4a874ad6.chunk.js.map": "/StomProject/static/js/453.4a874ad6.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f7f75c76.css",
-    "static/js/main.b303d9f8.js"
+    "static/js/main.bac32cac.js"
   ]
 }
